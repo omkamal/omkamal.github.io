@@ -298,7 +298,7 @@
       <div class="cmdk-dialog">
         <div class="cmdk-head">
           <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
-          <input type="text" class="cmdk-input" placeholder="Search 6 books, 49 course modules, 14 articles, 30+ cheatsheets…" autocomplete="off" spellcheck="false" />
+          <input type="text" class="cmdk-input" placeholder="Search 6 books, 38 course modules, 14 articles, 30+ cheatsheets…" autocomplete="off" spellcheck="false" />
           <button type="button" class="cmdk-esc" data-cmdk-close>ESC</button>
         </div>
         <div class="cmdk-tabs" role="tablist">

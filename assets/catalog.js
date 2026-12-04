@@ -16,7 +16,7 @@ window.OMAR_CATALOG = [
   {
     "type": "Page",
     "title": "Courses — Free Video Academy",
-    "sub": "6 structured video courses · 49 modules on YouTube & GitHub",
+    "sub": "5 structured video courses · 38 modules on YouTube & GitHub",
     "url": "courses/index.html",
     "tags": "courses youtube tutorials video"
   },
@@ -264,90 +264,6 @@ window.OMAR_CATALOG = [
     "sub": "Advanced GraphRAG & Knowledge Agents",
     "url": "courses/index.html#graphrag-1",
     "tags": "module video graphrag-1 Advanced GraphRAG & Knowledge Agents"
-  },
-  {
-    "type": "Course",
-    "title": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "sub": "Video course · Agent Memory Temporal Graphs Graphiti Mem0 Hypergraphs GNN-RAG",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "course graphrag-2 Agent Memory Temporal Graphs Graphiti Mem0 Hypergraphs GNN-RAG"
-  },
-  {
-    "type": "Module",
-    "title": "Module 1: LazyGraphRAG: Deferring the Cost of Understanding",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2A: Why Static Memory Breaks",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2B: Two Clocks: Event Time vs Ingestion Time",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2C: Validity Intervals & As-Of Queries",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2D: Contradiction & Invalidation",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2E: Meet Graphiti & Zep",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2F: The Memory Systems Landscape",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 2G: Auditability & Choosing Your Memory",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 3: Learned Graph Retrievers",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 4: Beyond Triples: Hypergraphs, Atoms & Trees",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
-  },
-  {
-    "type": "Module",
-    "title": "Module 5: Agentic Graph Traversal",
-    "sub": "Advanced GraphRAG & Knowledge Agents — Part 2",
-    "url": "courses/index.html#graphrag-2",
-    "tags": "module video graphrag-2 Advanced GraphRAG & Knowledge Agents — Part 2"
   },
   {
     "type": "Course",
